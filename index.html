@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#080B35" />
+  <title>Privacy Policy — VidMate (com.anshil.vidmate)</title>
+  <style>
+    :root {
+      --vm-navy: #080B35;
+      --vm-midnight: #10052F;
+      --vm-card: rgba(20, 27, 77, 0.72);
+      --vm-border: rgba(255, 255, 255, 0.14);
+      --vm-orange: #FF4A18;
+      --vm-pink: #F00078;
+      --vm-purple: #8700FF;
+      --vm-green: #12C875;
+      --vm-text: #F8FAFC;
+      --vm-muted: #CBD5E1;
+      --vm-grad-brand: linear-gradient(135deg, #FF4A18 0%, #F00078 52%, #8700FF 100%);
+      --vm-grad-bg: linear-gradient(165deg, #080B35 0%, #10052F 54%, #1B0747 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      background: var(--vm-grad-bg);
+      color: var(--vm-text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-shell {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    .hero-banner {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      padding: 24px 20px;
+      background: linear-gradient(145deg, rgba(255, 74, 24, 0.22), rgba(240, 0, 120, 0.22), rgba(135, 0, 255, 0.28));
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42);
+      margin-bottom: 18px;
+    }
+
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: var(--vm-grad-brand);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .logo-squircle {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--vm-grad-brand);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(240, 0, 120, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+      flex-shrink: 0;
+    }
+
+    .hero-titles h1 {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.3px;
+      color: #FFFFFF;
+    }
+
+    .hero-titles p {
+      font-size: 13.5px;
+      color: var(--vm-muted);
+      margin-top: 2px;
+    }
+
+    .meta-chips {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(8, 11, 53, 0.68);
+      border: 1px solid var(--vm-border);
+      font-size: 12px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .chip-green {
+      border-color: rgba(18, 200, 117, 0.45);
+      color: #6EE7B7;
+    }
+
+    .section-card {
+      background: var(--vm-card);
+      border: 1px solid var(--vm-border);
+      border-radius: 20px;
+      padding: 18px 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24);
+    }
+
+    .section-card h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .section-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 9px;
+      background: var(--vm-grad-brand);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-card p {
+      font-size: 13.8px;
+      color: var(--vm-muted);
+      margin-bottom: 10px;
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .section-card li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 13.6px;
+      color: var(--vm-muted);
+    }
+
+    .section-card li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--vm-grad-brand);
+    }
+
+    strong {
+      color: #FFFFFF;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.2px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(8, 11, 53, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #FDE68A;
+    }
+
+    a {
+      color: #FF8A5B;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #FF5FA2;
+    }
+
+    .highlight-box {
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(18, 200, 117, 0.12);
+      border: 1px solid rgba(18, 200, 117, 0.34);
+      font-size: 13.2px;
+      color: #E2FBE8;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, rgba(255, 74, 24, 0.18), rgba(135, 0, 255, 0.26));
+      border-color: rgba(240, 0, 120, 0.42);
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 12px;
+      padding: 11px 20px;
+      border-radius: 14px;
+      background: var(--vm-grad-brand);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.8px;
+      font-weight: 800;
+      box-shadow: 0 8px 22px rgba(240, 0, 120, 0.36);
+    }
+
+    .contact-btn:hover {
+      color: #FFFFFF;
+      opacity: 0.94;
+    }
+
+    .policy-footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 12px;
+      color: #94A3B8;
+    }
+
+    @media (max-width: 480px) {
+      .hero-titles h1 { font-size: 20px; }
+      .section-card { padding: 15px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero-banner">
+      <div class="brand-row">
+        <div class="logo-squircle" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="38" height="38" fill="none">
+            <path d="M15 16L32 50L49 16H39.5L32 32.5L24.5 16H15Z" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="hero-titles">
+          <h1>Privacy Policy</h1>
+          <p>VidMate — All-in-One Video Downloader &amp; Media Manager</p>
+        </div>
+      </div>
+      <div class="meta-chips">
+        <span class="chip">Developer: Anshil Technical</span>
+        <span class="chip">Package: <code>com.anshil.vidmate</code></span>
+        <span class="chip">Version 1.0.0</span>
+        <span class="chip chip-green">Zero Login &bull; Local-Only Storage</span>
+      </div>
+    </header>
+
+    <section class="section-card">
+      <h2><span class="section-num">1</span>App Identity &amp; Scope</h2>
+      <p>
+        This Privacy Policy governs your use of the <strong>VidMate — All-in-One Video Downloader</strong> mobile and web application (Android Package ID: <code>com.anshil.vidmate</code>, Version <code>1.0.0</code>), developed and published by <strong>Anshil Technical</strong>.
+      </p>
+      <p>
+        We are committed to protecting your privacy with full transparency in accordance with Google Play Developer Program policies. By using VidMate, you agree to the practices described in this policy.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">2</span>Zero Login &amp; No Personal Credential Collection</h2>
+      <p>
+        VidMate operates under a strict <strong>Zero-Login</strong> architecture. You receive 100% instant access to all app features without creating an account.
+      </p>
+      <ul>
+        <li>We do <strong>not</strong> require Google Sign-In, OAuth, email addresses, phone numbers, usernames, or passwords.</li>
+        <li>We do <strong>not</strong> collect, store, sell, or transmit your personal identity, contacts, SMS, call logs, or precise GPS location.</li>
+        <li>VidMate never reads, captures, or transmits login credentials or session cookies from third-party websites you visit inside the built-in browser.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">3</span>Local-Only Data Storage</h2>
+      <p>
+        All user settings, theme selections, bookmarks, download history, and saved media files are stored strictly on your own device and remain completely under your control:
+      </p>
+      <ul>
+        <li><strong>Web &amp; App Preferences:</strong> Stored locally via browser <code>localStorage</code> and <code>IndexedDB</code>.</li>
+        <li><strong>Downloaded Media Files:</strong> Saved inside Android app-scoped storage (<code>Downloads/VidMate</code>) or a user-chosen folder via the Android Storage Access Framework (<code>SAF</code>).</li>
+        <li><strong>Instant Deletion:</strong> You can clear your download history anytime from <strong>Settings &rarr; Clear History</strong> or delete files directly in the File Manager.</li>
+      </ul>
+      <div class="highlight-box">
+        <strong>Privacy Guarantee:</strong> Anshil Technical does not operate a cloud tracking server for your download history or local media library.
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">4</span>Advertising &amp; Google AdMob Disclosure</h2>
+      <p>
+        To keep VidMate free to use, the Android application integrates <strong>Google AdMob</strong> to display a single, non-intrusive interstitial advertisement capped at a maximum of once per app session at natural pause points.
+      </p>
+      <p>
+        Google AdMob and its advertising partners may automatically collect limited device signals—such as the Android Advertising ID, IP address, coarse diagnostics, and ad interaction metrics—to serve and measure ads in compliance with applicable laws.
+      </p>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        <li>How Google Uses Information from Partner Apps: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a></li>
+      </ul>
+      <p>
+        You can reset or opt out of personalized advertising at any time through your Android device's <strong>Settings &rarr; Privacy &rarr; Ads</strong> menu.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">5</span>Required Android Permissions</h2>
+      <p>VidMate requests only the minimum permissions required for its core download, notification, and media playback capabilities:</p>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Required to browse websites, check connectivity, fetch public media metadata, download files, and load Google AdMob.</li>
+        <li><code>POST_NOTIFICATIONS</code> (Android 13+): Optional runtime permission used exclusively to display live download progress and completion notifications.</li>
+        <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code> &amp; <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Keeps active user-initiated downloads and ExoPlayer playback running reliably when switching apps.</li>
+        <li><code>WRITE_EXTERNAL_STORAGE</code> (Android 9 and older only, <code>maxSdkVersion="28"</code>): Used only on legacy Android devices to save files. On Android 10+, VidMate uses zero-permission Scoped Storage and Android SAF pickers.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">6</span>Built-In Browser &amp; Third-Party Websites</h2>
+      <p>
+        VidMate includes an embedded HTTPS browser so you can directly visit official social media and video platforms. When you navigate to any external website (such as YouTube, Instagram, Facebook, TikTok, Vimeo, or others), your interaction with that website is governed by that platform's own Privacy Policy and Terms of Service.
+      </p>
+      <p>
+        VidMate does not inject tracking scripts into external websites and does not harvest your third-party account data.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">7</span>Copyright, Watermark &amp; DRM Compliance</h2>
+      <ul>
+        <li>VidMate respects intellectual property rights and copyright laws. Users are solely responsible for ensuring they have authorization before downloading or sharing any media.</li>
+        <li>VidMate preserves original source quality and <strong>never</strong> adds a VidMate watermark.</li>
+        <li>VidMate does <strong>not</strong> bypass Digital Rights Management (DRM), private paywalls, or platform copyright protections.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">8</span>Children's Privacy</h2>
+      <p>
+        VidMate is intended for a general audience and is not directed to children under the age of 13 (or the applicable minimum digital consent age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal data through a support email, please contact us so we can promptly delete it.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <h2><span class="section-num">9</span>Security &amp; Policy Updates</h2>
+      <p>
+        VidMate enforces HTTPS-only remote connections, rejects unsafe local/private network redirects, and sanitizes all saved file paths against directory traversal. We may update this Privacy Policy periodically to reflect app improvements or legal requirements. Updates will be published directly inside the app and on our hosted policy page.
+      </p>
+    </section>
+
+    <section class="section-card contact-card">
+      <h2><span class="section-num">10</span>Contact Us</h2>
+      <p>
+        If you have questions, privacy requests, or copyright inquiries regarding <strong>VidMate</strong> (<code>com.anshil.vidmate</code>), please reach out to our developer team:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Anshil Technical</li>
+        <li><strong>App Name:</strong> VidMate — All-in-One Video Downloader</li>
+        <li><strong>Package ID:</strong> <code>com.anshil.vidmate</code></li>
+        <li><strong>Email:</strong> <a href="mailto:anshiltechnical@gmail.com">anshiltechnical@gmail.com</a></li>
+      </ul>
+      <a class="contact-btn" href="mailto:anshiltechnical@gmail.com?subject=VidMate%20Privacy%20Policy%20Inquiry">Email Anshil Technical Support</a>
+    </section>
+
+    <footer class="policy-footer">
+      &copy; 2026 Anshil Technical &bull; VidMate (<code>com.anshil.vidmate</code>) &bull; All Rights Reserved
+    </footer>
+  </main>
+</body>
+</html>
